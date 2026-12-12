@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Set up AI-powered coding environment (AI assistant, Git, Node.js)",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "text": "Clone the example repository and install dependencies",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "text": "Run app locally with the mock API and development server",
+      "completed": true
+    },
+    {
+      "id": "4",
+      "text": "Run baseline tests before making changes",
+      "completed": false
+    },
+    {
+      "id": "5",
+      "text": "Make a small visual update with help from an AI assistant",
+      "completed": false
+    },
+    {
+      "id": "6",
+      "text": "Build and commit a functional update",
+      "completed": false
+    }
+  ]
+}
