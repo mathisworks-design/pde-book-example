@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import { AddTaskForm } from '@/components/AddTaskForm'
+import { TaskSummary } from '@/components/TaskSummary'
 import { TaskItem } from '@/components/TaskItem'
 import { TaskService, TaskServiceError, type Task } from '@/services/taskService'
 import { ANIMATION, LOADING_MESSAGES } from '@/constants'
@@ -292,8 +293,10 @@ function App() {
             <AddTaskForm onAddTask={handleAddTask} />
           </div>
 
+          {!loading && <TaskSummary tasks={tasks} />}
+
           {/* Tasks Section */}
-      <div>
+      <div className="mt-4">
             <h2>
               Tasks
             </h2>
